@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="PhysCache — physics-aware KV cache management for efficient spatiotemporal forecasting. A research project exploring the accuracy–memory trade-off in scientific machine learning.">
+<meta name="description" content="PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting. A research project exploring the accuracy–memory trade-off in scientific machine learning.">
 <meta name="theme-color" content="#ffffff">
-<title>PhysCache: Physics-Aware KV Caching for Efficient Spatiotemporal Forecasting</title>
+<title>PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting</title>
 <style>
 :root{--ink:#192a3d;--muted:#5c6b7a;--accent:#195d92;--teal:#087d75;--border:#e0e7ed;--wash:#f7fafc;--white:#fff;--width:1120px}
 *{box-sizing:border-box}
@@ -75,7 +75,7 @@ footer{border-top:1px solid var(--border);padding:23px 0 32px;color:var(--muted)
 <main id="top" class="shell">
   <div class="hero">
     <h1>Phys<span style="color:var(--accent)">Cache</span></h1>
-    <p class="hero-title">Physics-Aware KV Caching for Efficient <span>Spatiotemporal Forecasting</span></p>
+    <p class="hero-title">Training-Free Physics-Aware KV Cache Compression for <span>Spatiotemporal Forecasting</span></p>
     <div class="author-list" id="authors" aria-label="Project authors">
       <div class="author">
         <p class="authors"><a href="https://kv-park.github.io/">Keonvin Park</a></p>
@@ -86,9 +86,10 @@ footer{border-top:1px solid var(--border);padding:23px 0 32px;color:var(--muted)
         <p class="affiliation"><a href="https://sling.ai.kr/">SLING AI Inc.</a></p>
       </div>
     </div>
-    <p class="status">Research in progress &middot; Proposed method</p>
+    <p class="status">arXiv Preprint &middot; 2026</p>
     <div class="hero-actions">
       <a class="button primary" href="https://arxiv.org/abs/2612.48432">arXiv &#8599;</a>
+      <a class="button" href="https://github.com/ylee-sling/Phys-Cache">Code &#8599;</a>
       <a class="button" href="#methods">Explore the method</a>
       <a class="button" href="https://kv-park.github.io/PINT-JEPA/">Related project: PINT-JEPA &#8599;</a>
     </div>
@@ -100,7 +101,7 @@ footer{border-top:1px solid var(--border);padding:23px 0 32px;color:var(--muted)
   <div class="reading">
     <section id="abstract">
       <h2>Abstract</h2>
-      <p class="lead">Autoregressive spatiotemporal forecasting requires access to increasingly long histories of high-dimensional physical fields. Conventional KV cache eviction strategies rely primarily on recency or attention relevance, without explicitly accounting for the dynamics of the underlying physical system. PhysCache proposes a physics-aware KV cache management framework that integrates temporal changes, spatial gradients, and governing-equation residuals with attention-based relevance. By selectively retaining informative historical representations under a fixed memory budget, the framework aims to preserve forecasting accuracy and physical consistency while reducing persistent KV storage. Evaluation on atmospheric and simulated dynamical systems is planned.</p>
+      <p class="lead">Autoregressive spatiotemporal forecasting requires access to increasingly long histories of high-dimensional physical fields. Conventional KV cache eviction strategies rely primarily on recency or attention relevance, without explicitly accounting for the dynamics of the underlying physical system. PhysCache proposes a training-free physics-aware KV cache compression framework that integrates temporal changes, spatial gradients, and governing-equation residuals with attention-based relevance. By selectively retaining informative historical representations under a fixed memory budget, the framework aims to preserve forecasting accuracy and physical consistency while reducing persistent KV storage. The framework targets atmospheric and simulated dynamical systems.</p>
     </section>
     <section id="methods">
       <h2>Methods</h2>
@@ -140,7 +141,7 @@ footer{border-top:1px solid var(--border);padding:23px 0 32px;color:var(--muted)
           <tr><td>Measurements</td><td>Forecast RMSE, spatial consistency, persistent KV memory, peak memory, and end-to-end latency.</td></tr>
         </tbody>
       </table>
-      <p class="note">Experimental results and code release have not yet been reported on this page.</p>
+      <p class="note">Experimental results are not displayed on this page. See the <a href="https://arxiv.org/abs/2612.48432">preprint</a> and <a href="https://github.com/ylee-sling/Phys-Cache">code repository</a> for research details.</p>
     </section>
     <section id="related">
       <h2>Related Research</h2>
